@@ -1,0 +1,12 @@
+{
+  "name": "Lamumu CROSS",
+  "short_name": "Lamumu CROSS",
+  "id": "com.example.roadcrosser",
+  "description": "",
+  "orientation": "portrait",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
